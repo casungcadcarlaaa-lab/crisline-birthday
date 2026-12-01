@@ -238,6 +238,18 @@ body {
   margin-top: 0.5rem;
 }
 
+.hero-date .date-icon,
+.hero-time .date-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.calendar-svg {
+  display: block;
+}
+
 .hero-time {
   display: flex;
   align-items: center;
